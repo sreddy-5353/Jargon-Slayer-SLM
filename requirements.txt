@@ -1,0 +1,6 @@
+transformers>=4.46.0
+peft>=0.13.0
+accelerate>=0.34.0
+bitsandbytes>=0.45.0
+safetensors
+sentencepiece
